@@ -2,6 +2,8 @@
 
 A simple panel which contains a useful resource, an example, case study or external content such as a tool or service. 
 
+
+
 ## When to use it
 
 When you need to display something useful to the user and bring attention to it.
