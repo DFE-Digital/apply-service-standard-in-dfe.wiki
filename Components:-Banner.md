@@ -6,6 +6,8 @@ You can see an example of it on this page: [Service Standards - 2. Solve a whole
 
 ## How to use it
 
+Place the code snippet immediately after the H1 of the page, leave an empty line before and after to improve readability of the code.
+
 ### Code
 
 The ruby extension accepts 2 parameters, ```title``` and ```content```
@@ -16,9 +18,14 @@ The ruby extension accepts 2 parameters, ```title``` and ```content```
 
 Example:
 
-```ruby
+
+
+```md
+# The page title
+
 <%= banner_panel("You'll be assessed on this", "You'll be asked to demonstrate how you meet this at <a href='#'>service assessments</a>") %>
 
+The page body
 ```
 
 ## When to use it
