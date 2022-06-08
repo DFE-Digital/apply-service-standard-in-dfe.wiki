@@ -6,7 +6,7 @@ Orange information panel to draw the user's attention to something important
 
 ## Do and Don't list
 
-## [Example](https://github.com/DFE-Digital/apply-service-standard-in-dfe/wiki/Components:-Example)
+## [Example panel](https://github.com/DFE-Digital/apply-service-standard-in-dfe/wiki/Components:-Example)
 Simple bordered panel for examples, case studies and useful tools and resources.
 
 ## External link
