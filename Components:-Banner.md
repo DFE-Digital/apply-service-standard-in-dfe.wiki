@@ -2,6 +2,8 @@
 
 An orange panel which contains important content, displayed at the top of a content page. 
 
+![Screenshot of the banner component](https://github.com/DFE-Digital/apply-service-standard-in-dfe/blob/main/source/images/banner.png)
+
 ## When to use it
 
 When you need to display something important that the user needs to be aware of. 
