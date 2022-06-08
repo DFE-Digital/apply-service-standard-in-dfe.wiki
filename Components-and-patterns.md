@@ -1,12 +1,13 @@
 # Components and patterns
 Features you can use in your content to present content differently, highlight something important or draw the user's attention to something. 
 
-## [Banner]()
+## [Banner](https://github.com/DFE-Digital/apply-service-standard-in-dfe/wiki/Components:-Banner)
 Orange information panel to draw the user's attention to something important
 
 ## Do and Don't list
 
-## Example
+## [Example](https://github.com/DFE-Digital/apply-service-standard-in-dfe/wiki/Components:-Example)
+Simple bordered panel for examples, case studies and useful tools and resources.
 
 ## External link
 
