@@ -1,10 +1,14 @@
 # Banner
 
-The banner is an orange panel which tells the user something important. 
+An orange panel which contains important content, displayed at the top of a content page. 
 
-You can see an example of it on this page: [Service Standards - 2. Solve a whole problem for users](https://apply-the-service-standard.education.gov.uk/service-standard/2-solve-a-whole-problem-for-users.html)
+## When to use it
+
+When you need to display something important that the user needs to be aware of. 
 
 ## How to use it
+
+**Only use 1 per page and do not over-use it.**
 
 Place the code snippet immediately after the H1 of the page, leave an empty line before and after to improve readability of the code.
 
@@ -18,8 +22,6 @@ The ruby extension accepts 2 parameters, ```title``` and ```content```
 
 Example:
 
-
-
 ```md
 # The page title
 
@@ -27,12 +29,6 @@ Example:
 
 The page body
 ```
-
-## When to use it
-
-When you need to display something important about the page that the user needs to be aware of. 
-
-Only use 1 per page.
 
 ## When not to use it
 
