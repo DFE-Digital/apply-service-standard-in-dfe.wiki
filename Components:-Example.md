@@ -2,7 +2,7 @@
 
 A simple panel which contains a useful resource, an example, case study or external content such as a tool or service. 
 
-
+![Screenshot of the example banner component](https://github.com/DFE-Digital/apply-service-standard-in-dfe/blob/main/source/images/example.png)
 
 ## When to use it
 
