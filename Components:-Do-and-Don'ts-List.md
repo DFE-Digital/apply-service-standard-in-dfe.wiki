@@ -2,9 +2,9 @@
 
 Use Do and Don't lists to help users understand more easily what they should and shouldn't do.
 
-![Screenshot of the do list component](https://github.com/DFE-Digital/apply-service-standard-in-dfe/blob/main/source/images/do.png)
+![Screenshot of the do list component](https://github.com/DFE-Digital/apply-service-standard-in-dfe/blob/main/source/images/dolist.png)
 
-![Screenshot of the dont list component](https://github.com/DFE-Digital/apply-service-standard-in-dfe/blob/main/source/images/dont.png)
+![Screenshot of the dont list component](https://github.com/DFE-Digital/apply-service-standard-in-dfe/blob/main/source/images/dontlist.png)
 
 ## When to use it
 
