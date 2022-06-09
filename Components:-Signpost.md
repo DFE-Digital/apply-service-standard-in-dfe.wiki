@@ -10,7 +10,9 @@ When you want to encourage a click through to another resource related to the to
 
 ## How to use it
 
-You can use multiple of these on a page. 
+You can use multiple of these on a page, for example:
+
+![Screenshot of the signpost link component as group of 3](https://github.com/DFE-Digital/apply-service-standard-in-dfe/blob/main/source/images/listofsignposts.png)
 
 Leave an empty line before and after to improve readability of the code.
 
