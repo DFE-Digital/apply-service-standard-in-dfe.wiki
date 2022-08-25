@@ -10,6 +10,8 @@ Give used a clear list of things to do and not do.
 ## [Example panel](https://github.com/DFE-Digital/apply-service-standard-in-dfe/wiki/Components:-Example)
 Simple bordered panel for examples, case studies and useful tools and resources.
 
+## [Links]
+
 ## [Signpost link](https://github.com/DFE-Digital/apply-service-standard-in-dfe/wiki/Components:-Signpost)
 Stylized link with an arrow in a circle before it, used as a call to action (CTA).
 
