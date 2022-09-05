@@ -17,7 +17,7 @@ Links that take the user outside the service:
 
 ### Internal site links
 Links that take the user to a page within Apply the Service Standard, or, Design in DfE. 
-For example: This guidance will help you apply [standard point 1 understand users and their needs (opens in new tab)](https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs)
+For example: This guidance will help you apply [standard point 1 (opens in new tab)](https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs)
 
 ### Intranet site links
 Links that take the user to a page on DfE intranet: 
