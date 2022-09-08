@@ -8,3 +8,4 @@ Things you can use to display content in a different way. For example:
 - Notification banners
 - Panels
 - Signpost links
+- Site links
