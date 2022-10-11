@@ -1,4 +1,4 @@
-# Welcome to the Apply the Service Standard in DfE Wiki.
+# Apply the Service Standard in DfE Wiki
 
 
 ## [Components](https://github.com/DFE-Digital/apply-service-standard-in-dfe/wiki/Components-and-patterns)
