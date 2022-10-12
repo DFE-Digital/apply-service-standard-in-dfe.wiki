@@ -10,18 +10,9 @@ Give used a clear list of things to do and not do.
 ## [Example panel](https://github.com/DFE-Digital/apply-service-standard-in-dfe/wiki/Components:-Example)
 Simple bordered panel for examples, case studies and useful tools and resources.
 
-## Links
+## [Links](https://github.com/DFE-Digital/apply-service-standard-in-dfe/wiki/Pattern:-Links)
 
-### External site links
-Links that take the user outside the service: 
-
-### Internal site links
-Links that take the user to a page within Apply the Service Standard, or, Design in DfE. 
-For example: This guidance will help you apply [standard point 1 (opens in new tab)](https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs)
-
-### Intranet site links
-Links that take the user to a page on DfE intranet. For example: a [Data Protection Impact Assessment (DPIA) (opens intranet page in new tab)](https://educationgovuk.sharepoint.com/sites/lvewp00158/SitePages/DPIA.aspx) has been started, where necessary
-
+How to write link content.
 
 
 ## [Signpost link](https://github.com/DFE-Digital/apply-service-standard-in-dfe/wiki/Components:-Signpost)
