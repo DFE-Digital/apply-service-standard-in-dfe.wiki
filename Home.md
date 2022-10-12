@@ -5,7 +5,9 @@
 Things you can use to display content in a different way. For example:
 
 - Do and Don't lists
+- Links
 - Notification banners
 - Panels
 - Signpost links
 - Site links
+- Tags
