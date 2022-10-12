@@ -27,6 +27,7 @@ Links that take the user to a page on DfE intranet. For example: a [Data Protect
 ## [Signpost link](https://github.com/DFE-Digital/apply-service-standard-in-dfe/wiki/Components:-Signpost)
 Stylized link with an arrow in a circle before it, used as a call to action (CTA).
 
-## Tags [Component to show the status of something] (https://github.com/DFE-Digital/apply-service-standard-in-dfe/wiki/Tag#tag)
+## [Tags](https://github.com/DFE-Digital/apply-service-standard-in-dfe/wiki/Tag#tag)
+
 
 
