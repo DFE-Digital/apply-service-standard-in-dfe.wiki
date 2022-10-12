@@ -28,6 +28,6 @@ Links that take the user to a page on DfE intranet. For example: a [Data Protect
 Stylized link with an arrow in a circle before it, used as a call to action (CTA).
 
 ## [Tags](https://github.com/DFE-Digital/apply-service-standard-in-dfe/wiki/Tag#tag)
-
+Use to show the status of something
 
 
