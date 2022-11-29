@@ -14,7 +14,7 @@ You can use multiple of these on a page, for example:
 
 ![Screenshot of the signpost link component as group of 3](https://github.com/DFE-Digital/apply-service-standard-in-dfe/blob/main/source/images/Tags.4.png)
 
-Tags contain job descriptions relating to roles in service design teams. For example, content designer, user researcher, developer.
+Tags contain job descriptions relating to roles in service design teams. For example, content designer, architects, delivery managers, product managers, developers.
 
 
 
