@@ -41,4 +41,4 @@ The first parameter is an array, these must be a comma separated list of items c
 
 ## When not to use it
 
-- If you only have 1 Do - or 1 Don't, consider using [inset text]() or a [warning panel]() instead.
+- If you only have 1 Do - or 1 Don't, consider using [inset text](https://design-system.service.gov.uk/components/inset-text/) or [warning text](https://design-system.service.gov.uk/components/warning-text/) instead.
