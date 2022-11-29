@@ -1,4 +1,4 @@
-# Do and Don'ts list
+# Do and Don't lists
 
 Use Do and Don't lists to help users understand more easily what they should and shouldn't do.
 
