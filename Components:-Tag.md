@@ -12,7 +12,7 @@ Use the tag component when it’s possible for something to have more than one s
 
 You can use multiple of these on a page, for example:
 
-![Screenshot of the signpost link component as group of 3](https://github.com/DFE-Digital/apply-service-standard-in-dfe/blob/main/source/images/tags.4.png)
+![Screenshot of the signpost link component as group of 3](https://github.com/DFE-Digital/apply-service-standard-in-dfe/blob/main/source/images/Tags.4.png)
 
 Tags contain job descriptions relating to roles in service design teams. For example, content designer, user researcher, developer.
 
