@@ -26,4 +26,4 @@ How to write link content.
 
 ## [Style guide](https://docs.google.com/document/d/1T7fto8dJLHbOL7JDk9CMAQizWIDbzv88zLce9myTX8Q/edit#heading=h.7vfblucegbmp)
 
-A space to document definitions of words or common phrases we use that are specific to the service. We follow the [GOV.UK style guide] (https://www.gov.uk/guidance/style-guide) and the [DfE style guide] (https://educationgovuk.sharepoint.com/sites/how-do-i/SitePages/communications.aspx). 
+A space to document definitions of words or common phrases we use that are specific to the service. We follow the[GOV.UK style guide](https://www.gov.uk/guidance/style-guide) and the[DfE style guide](https://educationgovuk.sharepoint.com/sites/how-do-i/SitePages/communications.aspx).
