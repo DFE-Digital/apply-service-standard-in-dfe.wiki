@@ -24,4 +24,4 @@ Use to show the status of something
 
 How to write link content.
 
-## [Style guide for Apply the Service Standard in DfE]  (https://docs.google.com/document/d/1T7fto8dJLHbOL7JDk9CMAQizWIDbzv88zLce9myTX8Q/edit#heading=h.7vfblucegbmp)
+## [Style guide for Apply the Service Standard in DfE]  
