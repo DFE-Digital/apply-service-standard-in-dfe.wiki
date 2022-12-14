@@ -21,6 +21,7 @@ Use to show the status of something
 ## Patterns
 
 ### [Content structure](https://github.com/DFE-Digital/apply-service-standard-in-dfe/wiki/Pattern:-content-structure)
+How to write H1s and descriptions
 
 ### [Links](https://github.com/DFE-Digital/apply-service-standard-in-dfe/wiki/Pattern:-Links)
 
