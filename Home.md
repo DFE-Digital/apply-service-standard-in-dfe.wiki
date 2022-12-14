@@ -1,4 +1,4 @@
-# Apply the Service Standard in DfE Wiki
+# Apply the Service Standard in DfE wiki
 
 This wiki contains components and patterns for how we design the service and write consistently.
 
