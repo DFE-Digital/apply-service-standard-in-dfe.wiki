@@ -1,7 +1,9 @@
 ## Links
 
 ### External site links
-Links that take the user outside the service: 
+Links that take the user outside the service.
+
+For example: hypotheses tested with a variety of quick, throwaway [prototypes](https://design.education.gov.uk/prototyping/) (opens in new tab) 
 
 ### Internal site links
 Links that take the user to a page within Apply the Service Standard, or, Design in DfE. 
